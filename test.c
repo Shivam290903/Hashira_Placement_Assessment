@@ -43,9 +43,9 @@ long long lagrangeInterpolation(int x[], long long y[], int k) {
 }
 
 int main() {
-    // -------------------------------
+ 
     // Test Case 1
-    // -------------------------------
+
     printf("=== Test Case 1 ===\n");
     int n1 = 4, k1 = 3;
     int x1[4] = {1,2,3,6};
@@ -65,9 +65,8 @@ int main() {
     printf("Output for TestCase-1: %lld\n", secret1);
     printf("Wrong Data Set Points: None\n\n");
 
-    // -------------------------------
     // Test Case 2
-    // -------------------------------
+
     printf("=== Test Case 2 ===\n");
     int n2 = 10, k2 = 7;
     int x2[10] = {1,2,3,4,5,6,7,8,9,10};
@@ -91,7 +90,7 @@ int main() {
                 i+1, x2[i], nums2[i], bases2[i], y2[i]);
     }
 
-    // Drop inconsistent points: #2 and #8
+   
     int xuse2[7] = {1,3,4,5,6,7,9};
     long long yuse2[7] = {y2[0], y2[2], y2[3], y2[4], y2[5], y2[6], y2[8]};
     long long secret2 = lagrangeInterpolation(xuse2, yuse2, k2);
